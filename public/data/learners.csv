@@ -1,0 +1,6 @@
+learner_id,name,interests,goals,current_level,hours_per_week,completed_courses,skill_levels
+L001,Aisha Khan,"machine learning, data science, python",Become a job-ready ML engineer within 6 months,beginner,12,"C001,C004,C021","{""Python Basics"": 0.8, ""SQL"": 0.5, ""Pandas"": 0.6, ""Statistics"": 0.3, ""Scikit-learn"": 0.1}"
+L002,Marcus Chen,"web development, react, full-stack",Build and ship production web apps as a full-stack developer,beginner,10,"C005,C006","{""HTML"": 0.7, ""CSS"": 0.6, ""JavaScript"": 0.5, ""React"": 0.2, ""Node.js"": 0.1}"
+L003,Priya Sharma,"LLMs, NLP, AI applications",Build RAG-powered AI products and understand transformers deeply,intermediate,15,"C001,C011,C021,C024,C028","{""Python Intermediate"": 0.7, ""Pandas"": 0.7, ""Scikit-learn"": 0.6, ""Neural Networks"": 0.5, ""NLP"": 0.3, ""LLMs"": 0.2}"
+L004,Jordan Lee,"devops, cloud, kubernetes",Transition from developer to DevOps / platform engineer,intermediate,8,"C003,C007,C015,C020","{""Git"": 0.8, ""Linux"": 0.7, ""Docker"": 0.6, ""Node.js"": 0.5, ""AWS Basics"": 0.2}"
+L005,Sofia Alvarez,"data analytics, dashboards, sql",Move from Excel analyst to data analyst role,beginner,8,C008,"{""Data Literacy"": 0.7, ""SQL"": 0.2, ""Dashboards"": 0.3, ""Statistics"": 0.2}"

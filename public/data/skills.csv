@@ -1,0 +1,79 @@
+skill_id,skill_name,skill_category,description,aliases,difficulty
+S01,Python Basics,Programming,"Core Python syntax, data types, control flow and functions.","python,python fundamentals",1.0
+S02,Python Intermediate,Programming,"Intermediate Python, modules, packaging and practical patterns.","python advanced,intermediate python",2.0
+S03,OOP,Programming,"Object-oriented programming using classes, inheritance and composition.",oop,2.0
+S04,Problem Solving,Programming,"Computational thinking, decomposition and algorithmic problem solving.",problem solving,1.0
+S05,Git,Tools,"Version control, branching, commits, pull requests and collaboration.",git,1.5
+S06,SQL,Data,"Relational querying, joins, aggregation and data manipulation.",sql,1.7
+S07,Advanced SQL,Data,"Window functions, CTEs, query plans and analytical SQL.",advanced sql,2.0
+S08,HTML,Web,Semantic HTML and accessible web page structure.,html,1.0
+S09,CSS,Web,"Modern CSS layouts, responsive design and styling.",css,1.0
+S10,JavaScript,Web,"Modern JavaScript, DOM, events and asynchronous programming.",javascript,1.5
+S11,TypeScript,Web,Static typing and advanced types for JavaScript applications.,typescript,2.0
+S12,React,Web,Component-based frontend development with React.,react,2.0
+S13,Node.js,Web,Server-side JavaScript and backend application development.,node.js,2.0
+S14,REST APIs,Web,"HTTP-based API concepts, endpoints, requests and responses.",rest apis,2.0
+S15,API Design,Web,"Resource modeling, versioning, validation and API documentation.",api design,2.0
+S16,Full-Stack Development,Web,Building and deploying frontend and backend applications.,full-stack development,2.0
+S17,Next.js,Web,Production React applications using Next.js.,next.js,2.0
+S18,GraphQL,Web,"Schema-driven APIs, queries, mutations and resolvers.",graphql,2.0
+S19,Linux,DevOps,"Linux filesystem, processes, shell and command-line operations.",linux,1.0
+S20,Docker,DevOps,"Containerization, Dockerfiles and container workflows.",docker,2.0
+S21,Kubernetes,DevOps,Container orchestration using Kubernetes primitives.,kubernetes,3.0
+S22,CI/CD,DevOps,"Automated testing, building and deployment pipelines.",ci/cd,2.0
+S23,Terraform,DevOps,Infrastructure as code and reproducible cloud provisioning.,terraform,3.0
+S24,Observability,DevOps,"Logs, metrics, traces and production system visibility.",observability,3.0
+S25,Data Literacy,Data,"Understanding data, metrics, charts and analytical questions.",data literacy,1.0
+S26,Pandas,Data Science,"Tabular data cleaning, transformation and analysis with Pandas.",pandas,1.5
+S27,Data Visualization,Data Science,Communicating analytical results through effective visualizations.,"visualization,data viz",1.0
+S28,EDA,Data Science,Exploratory data analysis and discovery of patterns in datasets.,eda,2.0
+S29,Statistics,Math,"Descriptive statistics, distributions, inference and hypothesis testing.",statistics,1.0
+S30,Linear Algebra,Math,"Vectors, matrices and linear algebra concepts used in ML.",linear algebra,1.0
+S31,Probability,Math,Probability concepts and uncertainty for data science.,probability,1.0
+S32,Scikit-learn,Machine Learning,Practical machine learning workflows using scikit-learn.,"sklearn,scikit learn",2.0
+S33,Supervised Learning,Machine Learning,Regression and classification learning methods.,supervised learning,2.0
+S34,Feature Engineering,Machine Learning,"Creating, transforming and selecting useful model features.",feature engineering,2.0
+S35,Model Evaluation,Machine Learning,"Validation, metrics, cross-validation and model selection.",model evaluation,2.0
+S36,Ensemble Methods,Machine Learning,Combining multiple models for stronger predictive performance.,ensemble methods,3.0
+S37,XGBoost,Machine Learning,Gradient-boosted tree modeling with XGBoost.,xgboost,3.0
+S38,Neural Networks,Deep Learning,"Neural network architecture, training and backpropagation.",neural nets,2.0
+S39,PyTorch,Deep Learning,Deep learning model development with PyTorch.,pytorch,2.0
+S40,Computer Vision,Deep Learning,Machine learning techniques for image and visual data.,computer vision,3.0
+S41,CNNs,Deep Learning,Convolutional neural networks for image and spatial data.,cnns,3.0
+S42,NLP,Deep Learning,Natural language processing and text modeling.,nlp,3.0
+S43,Transformers,Deep Learning,Attention-based transformer architectures.,"attention models,transformer models",3.0
+S44,Embeddings,Deep Learning,Vector representations for semantic search and ML applications.,embeddings,3.0
+S45,Recommendation Systems,Machine Learning,"Content-based, collaborative and hybrid recommendation methods.","recommender systems,recommendation engine",3.0
+S46,MLOps,Machine Learning,"Operational practices for deploying, monitoring and maintaining ML systems.","machine learning operations,ml operations",3.0
+S47,Time Series,Data Science,Modeling and forecasting sequential temporal data.,time series,2.0
+S48,A/B Testing,Data Science,Controlled experimentation and statistical comparison.,a/b testing,2.0
+S49,Applied ML,Machine Learning,End-to-end application of machine learning to real problems.,applied ml,2.0
+S50,AWS Basics,Cloud,Fundamental AWS cloud services and concepts.,aws basics,1.0
+S51,System Design,Engineering,"Scalable, reliable software architecture and distributed systems.",system design,3.0
+S52,PostgreSQL,Data,Practical knowledge of PostgreSQL.,postgresql,2.0
+S53,Database Design,Data,Practical knowledge of Database Design.,database design,2.0
+S54,Cybersecurity Basics,Security,"Threats, security principles, encryption and secure coding.",cybersecurity basics,1.0
+S55,Ethical Hacking,Security,Authorized security testing and vulnerability assessment.,ethical hacking,2.0
+S56,Flutter,Mobile,Cross-platform application development with Flutter.,flutter,2.0
+S57,Dart,Mobile,Dart programming for Flutter applications.,dart,2.0
+S58,Product Thinking,Product,User-focused prioritization and product problem solving.,product thinking,1.0
+S59,Technical Writing,Career,"Technical documentation, RFCs and clear engineering communication.",technical writing,1.0
+S60,Interview Prep,Career,Coding interview patterns and preparation.,interview prep,2.0
+S61,Prompt Engineering,AI,Designing effective prompts and structured LLM interactions.,prompt engineering,2.0
+S62,LLMs,AI,Large language model concepts and applications.,"large language models,llm",2.0
+S63,LLM Applications,AI,Production applications built around language models.,llm applications,3.0
+S64,RAG,AI,Retrieval-augmented generation using external knowledge.,rag,3.0
+S65,LangChain,AI,Framework concepts for composing LLM application workflows.,langchain,3.0
+S66,Agents,AI,Tool-using and multi-step AI agent workflows.,agents,3.0
+S67,Responsible AI,AI,"Fairness, safety, privacy and governance for AI.",responsible ai,2.0
+S68,Dashboards,Data,Interactive dashboards and KPI communication.,dashboards,1.0
+S69,BI,Data,Business intelligence and decision-support analytics.,bi,2.1
+S70,Apache Spark,Data Engineering,Distributed data processing with Apache Spark.,apache spark,3.0
+S71,Airflow,Data Engineering,Workflow orchestration and data pipeline scheduling.,airflow,3.0
+S72,ETL,Data Engineering,"Extract, transform and load data workflows.",etl,3.0
+S73,Redis,Engineering,In-memory data structures and application caching.,redis,2.0
+S74,Caching,Engineering,Caching strategies for application performance.,caching,2.0
+S75,Generative AI,AI,Generative models and multimodal AI concepts.,generative ai,1.0
+S76,Applied AI,AI,Applying AI techniques to real-world products.,applied ai,3.0
+S77,Data Structures,Programming,Core data structures and their computational tradeoffs.,data structures,2.0
+S78,Algorithms,Programming,"Algorithm design, analysis and common algorithmic techniques.",algorithms,1.7
