@@ -9,6 +9,7 @@ import {
 import { DATA } from "./data";
 import "./styles.css";
 
+const API_URL = import.meta.env.VITE_API_URL || "";
 const LEVEL_RANK = { beginner: 1, intermediate: 2, advanced: 3 };
 
 const norm = (v="") => String(v).toLowerCase().trim();
@@ -352,7 +353,7 @@ function App() {
         roadmap:roadmap.slice(0,8).map(c=>({course_id:c.course_id,title:c.title,duration_hours:c.duration_hours})),
         feedback, preferences, progress:progressData, assessments:assessmentResults
       };
-      const res=await fetch("/api/chat",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({message:q,context,history:messages.slice(-8)})});
+      const res = await fetch(`${API_URL}/api/chat`, {method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({message:q,context,history:messages.slice(-8)})});
       if(!res.ok) throw new Error("AI service unavailable");
       const data=await res.json();
       setMessages(m=>[...m,{role:"bot",text:data.reply || "I couldn't generate a response right now."}]);
